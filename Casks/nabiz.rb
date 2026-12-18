@@ -1,6 +1,6 @@
 cask "nabiz" do
-  version "1.2"
-  sha256 "c23049dd40d92b3deadcbf6a9a4bfa13736aeaf179a7827504220840b8b6f069"
+  version "1.3"
+  sha256 "88ba89edb7ee26ee3a34627139136f0883950d950dda9f9c755a5fe23b236cd5"
 
   url "https://github.com/alicinaroglu/nabiz/releases/download/v#{version}/Nabiz.dmg"
   name "Nabız"
